@@ -4,55 +4,9 @@ PRODID:-//KPS Family Helper//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:2026-12-10-0-Christmas-Jumper-and-Christmas-Dinner-Day-Huntingt@kps-p
- arent-helper
-DTSTAMP:20261209T105808Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Christmas Jumper and Christmas Dinner Day (Huntington Place\, Yea
- rs 5–13)
-LOCATION:HP site
-DESCRIPTION:Non-uniform\, with a Christmas jumper encouraged. Suggested £
- 1 donation to Matthew’s Meals. Packed-lunch pupils who want a Christmas 
- dinner need enough funds on Arbor. Source: Newsletter\, 4 Dec 2026. Date
- s can change – check Arbor.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-14-1-Library-Rock-Rap-Christmas-storytelling-games-and-@kps-p
- arent-helper
-DTSTAMP:20261209T105808Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Library: Rock & Rap Christmas storytelling\, games and crafts (Ye
- ars 9–11)
-LOCATION:HP Library
-DESCRIPTION:Source: Library Times\, Edition 5. Dates can change – check A
- rbor.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-15-2-Family-carol-service-at-St-George-s@kps-parent-helper
-DTSTAMP:20261209T105808Z
-DTSTART:20261215T190000
-DTEND:20261215T200000
-SUMMARY:Family carol service at St George’s
-LOCATION:St George’s
-DESCRIPTION:Families are warmly invited. Source: Newsletter\, 4 Dec 2026.
-  Dates can change – check Arbor.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-3-Family-carol-service-at-Alnham@kps-parent-helper
-DTSTAMP:20261209T105808Z
-DTSTART:20261216T183000
-DTEND:20261216T193000
-SUMMARY:Family carol service at Alnham
-LOCATION:Alnham
-DESCRIPTION:Families are warmly invited. Source: Newsletter\, 4 Dec 2026.
-  Dates can change – check Arbor.
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-4-School-closes-for-Christmas-end-of-term-times@kps-parent
+UID:2026-12-17-0-School-closes-for-Christmas-end-of-term-times@kps-parent
  -helper
-DTSTAMP:20261209T105808Z
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:School closes for Christmas: end-of-term times
@@ -63,9 +17,9 @@ DESCRIPTION:Years 5–6 walk back from St George’s with staff and leave at
   Dec 2026. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-5-Carol-service-Senior-School-Years-9-13-@kps-parent-helpe
+UID:2026-12-17-1-Carol-service-Senior-School-Years-9-13-@kps-parent-helpe
  r
-DTSTAMP:20261209T105808Z
+DTSTAMP:20261217T145439Z
 DTSTART:20261217T142000
 DTEND:20261217T152000
 SUMMARY:Carol service: Senior School (Years 9–13)
@@ -74,9 +28,9 @@ DESCRIPTION:Source: Newsletter\, 4 Dec 2026. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-17-6-Pupils-dismissed-from-St-George-s-Years-9-13@kps-parent-
+UID:2026-12-17-2-Pupils-dismissed-from-St-George-s-Years-9-13@kps-parent-
  helper
-DTSTAMP:20261209T105808Z
+DTSTAMP:20261217T145439Z
 DTSTART:20261217T151500
 DTEND:20261217T161500
 SUMMARY:Pupils dismissed from St George’s: Years 9–13
@@ -85,8 +39,8 @@ DESCRIPTION:Source: Newsletter\, 4 Dec 2026. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-7-INSET-day-school-closed@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2026-12-18-3-INSET-day-school-closed@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:INSET day: school closed
@@ -94,8 +48,8 @@ DESCRIPTION:Source: Primary key dates\, 6 Nov update. Dates can change –
  check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-04-8-INSET-day-school-closed@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-04-4-INSET-day-school-closed@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:INSET day: school closed
@@ -103,8 +57,8 @@ DESCRIPTION:Source: Primary key dates\, 6 Nov update. Dates can change –
  check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-05-9-School-reopens-after-Christmas@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-05-5-School-reopens-after-Christmas@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:School reopens after Christmas
@@ -112,8 +66,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-06-10-Volleyball-club-starts@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-06-6-Volleyball-club-starts@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270106T154500
 DTEND:20270106T164500
 SUMMARY:Volleyball club starts
@@ -121,8 +75,8 @@ LOCATION:Sports Hall
 DESCRIPTION:Source: Spring Term 1 clubs. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-07-11-Climbing-club-starts-50-14-places-@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-07-7-Climbing-club-starts-50-14-places-@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270107T154500
 DTEND:20270107T164500
 SUMMARY:Climbing club starts (£50\, 14 places)
@@ -130,9 +84,9 @@ LOCATION:Sports Hall
 DESCRIPTION:Source: Spring Term 1 clubs. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-07-12-Trampoline-club-starts-Years-5-9-50-16-places-@kps-pare
- nt-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-07-8-Trampoline-club-starts-Years-5-9-50-16-places-@kps-paren
+ t-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270107T154500
 DTEND:20270107T164500
 SUMMARY:Trampoline club starts (Years 5–9\, £50\, 16 places)
@@ -140,9 +94,9 @@ LOCATION:Sports Hall
 DESCRIPTION:Source: Spring Term 1 clubs. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-11-13-Safeguarding-parent-session-online-safety-healthy-@kps-
- parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-11-9-Safeguarding-parent-session-online-safety-healthy-@kps-p
+ arent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270111T161500
 DTEND:20270111T171500
 SUMMARY:Safeguarding parent session: online safety\, healthy relationship
@@ -152,8 +106,8 @@ DESCRIPTION:Led by Mrs Pearson. Source: Parental Engagement Opportunities
  \, Spring 2027. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-12-14-Badminton-club-starts-Years-9-13-@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-12-10-Badminton-club-starts-Years-9-13-@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270112T154500
 DTEND:20270112T164500
 SUMMARY:Badminton club starts (Years 9–13)
@@ -161,8 +115,8 @@ LOCATION:Sports Hall
 DESCRIPTION:Source: Spring Term 1 clubs. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-22-15-Year-9-immunisations@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-01-22-11-Year-9-immunisations@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Year 9 immunisations
@@ -170,8 +124,8 @@ DESCRIPTION:Source: Secondary key dates\, Jan–Mar 2027. Dates can change
  – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-12-16-School-closes-for-February-half-term@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-02-12-12-School-closes-for-February-half-term@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270212T154500
 DTEND:20270212T164500
 SUMMARY:School closes for February half-term
@@ -179,9 +133,9 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-22-17-School-reopens-after-February-half-term@kps-parent-help
+UID:2027-02-22-13-School-reopens-after-February-half-term@kps-parent-help
  er
-DTSTAMP:20261209T105808Z
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:School reopens after February half-term
@@ -189,8 +143,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-01-18-Year-9-immunisations@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-03-01-14-Year-9-immunisations@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Year 9 immunisations
@@ -198,9 +152,9 @@ DESCRIPTION:Source: Secondary key dates\, Jan–Mar 2027. Dates can change
  – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-02-19-North-Tyneside-Parent-Forum-SEND-Connect-co-regula@kps-
+UID:2027-03-02-15-North-Tyneside-Parent-Forum-SEND-Connect-co-regula@kps-
  parent-helper
-DTSTAMP:20261209T105808Z
+DTSTAMP:20261217T145439Z
 DTSTART:20270302T163000
 DTEND:20270302T170000
 SUMMARY:North Tyneside Parent Forum: SEND Connect\, co-regulation in youn
@@ -210,17 +164,17 @@ DESCRIPTION:Led by Mrs Watson. Source: Parental Engagement Opportunities\
  , Spring 2027. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-05-20-PTA-Special-Someone-event@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-03-05-16-PTA-Special-Someone-event@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:PTA “Special Someone” event
 DESCRIPTION:Source: PTA Newsletter. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-11-21-Parent-forum-and-listening-event-whole-school-@kps-pare
+UID:2027-03-11-17-Parent-forum-and-listening-event-whole-school-@kps-pare
  nt-helper
-DTSTAMP:20261209T105808Z
+DTSTAMP:20261217T145439Z
 DTSTART:20270311T163000
 DTEND:20270311T173000
 SUMMARY:Parent forum and listening event (whole school)
@@ -229,8 +183,8 @@ DESCRIPTION:Led by Mr Clarke. Source: Parental Engagement Opportunities\,
   Spring 2027. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-24-22-Grade-Cards-Years-7-8-and-9@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-03-24-18-Grade-Cards-Years-7-8-and-9@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Grade Cards: Years 7\, 8 and 9
@@ -238,8 +192,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-24-23-School-closes-for-Easter@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-03-24-19-School-closes-for-Easter@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270324T154500
 DTEND:20270324T164500
 SUMMARY:School closes for Easter
@@ -247,8 +201,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-25-24-INSET-day-school-closed@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-03-25-20-INSET-day-school-closed@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:INSET day: school closed
@@ -256,8 +210,8 @@ DESCRIPTION:Source: Jan–Mar key dates sheets. Dates can change – check Ar
  bor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-12-25-School-reopens-after-Easter@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-04-12-21-School-reopens-after-Easter@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:School reopens after Easter
@@ -265,8 +219,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-03-26-School-closed-May-Day-bank-holiday@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-05-03-22-School-closed-May-Day-bank-holiday@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:School closed: May Day bank holiday
@@ -274,8 +228,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-05-28-27-School-closes-for-May-half-term@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-05-28-23-School-closes-for-May-half-term@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270528T154500
 DTEND:20270528T164500
 SUMMARY:School closes for May half-term
@@ -283,8 +237,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-07-28-School-reopens-after-May-half-term@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-06-07-24-School-reopens-after-May-half-term@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:School reopens after May half-term
@@ -292,17 +246,17 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-06-18-29-PTA-Special-Someone-event@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-06-18-25-PTA-Special-Someone-event@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:PTA “Special Someone” event
 DESCRIPTION:Source: PTA Newsletter. Dates can change – check Arbor.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-07-12-30-Class-teacher-reports-Reception-Year-6-and-Extende@kps-
+UID:2027-07-12-26-Class-teacher-reports-Reception-Year-6-and-Extende@kps-
  parent-helper
-DTSTAMP:20261209T105808Z
+DTSTAMP:20261217T145439Z
 DTSTART;VALUE=DATE:20270712
 DTEND;VALUE=DATE:20270713
 SUMMARY:Class teacher reports (Reception–Year 6) and Extended Grade Cards
@@ -311,8 +265,8 @@ DESCRIPTION:Source: Parent Information Pack. Dates can change – check Arb
  or.
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-07-14-31-School-closes-for-summer@kps-parent-helper
-DTSTAMP:20261209T105808Z
+UID:2027-07-14-27-School-closes-for-summer@kps-parent-helper
+DTSTAMP:20261217T145439Z
 DTSTART:20270714T144500
 DTEND:20270714T154500
 SUMMARY:School closes for summer
